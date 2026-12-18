@@ -39,6 +39,8 @@ const decrypted = await decrypt(encrypted, password)
 
 ## Releasing
 
+Run `pnpm install` before checking a version locally. Use a higher SemVer without a leading `v` or build metadata. For example, `1.0.0-rc.10` follows `1.0.0-rc.2`.
+
 Releases are version-first and dispatched by hand: one workflow run does the whole release,
 so a `git push` on its own never publishes anything.
 

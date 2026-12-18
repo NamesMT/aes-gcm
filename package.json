@@ -2,7 +2,7 @@
   "name": "@namesmt/aes-gcm",
   "type": "module",
   "version": "1.1.2",
-  "packageManager": "pnpm@12.4.1",
+  "packageManager": "pnpm@12.29.0",
   "description": "Dead simple cross-platform AES-GCM encryption util package.",
   "author": "NamesMT <dangquoctrung123@gmail.com>",
   "license": "MIT",

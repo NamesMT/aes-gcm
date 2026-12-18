@@ -1,6 +1,41 @@
 # Changelog
 
 
+## v1.1.2
+
+[compare changes](https://github.com/NamesMT/aes-gcm/compare/v1.1.1...v1.1.2)
+
+### 🩹 Fixes
+
+- **release:** Validate canonical versions and order prereleases with semver ([3b394b1](https://github.com/NamesMT/aes-gcm/commit/3b394b1))
+- **release:** Validate notes before pushing the commit and tag atomically ([3b883cd](https://github.com/NamesMT/aes-gcm/commit/3b883cd))
+- Build distribution files for clean npm and pnpm packs ([2ef7c6b](https://github.com/NamesMT/aes-gcm/commit/2ef7c6b))
+- Mark GitHub prereleases and publish them to npm next ([9a13fb4](https://github.com/NamesMT/aes-gcm/commit/9a13fb4))
+
+### 📖 Documentation
+
+- Add the working-method, conciseness and user-docs rules ([26f24a8](https://github.com/NamesMT/aes-gcm/commit/26f24a8))
+- Make the README rule a preference, not a false description ([73d5a71](https://github.com/NamesMT/aes-gcm/commit/73d5a71))
+- Add the three-tier docs convention ([8807e8e](https://github.com/NamesMT/aes-gcm/commit/8807e8e))
+- **agent:** Canonical section names and order, and the method inline ([91b5f29](https://github.com/NamesMT/aes-gcm/commit/91b5f29))
+- **agents:** Bound code-comment length, not just its topic ([9e6baee](https://github.com/NamesMT/aes-gcm/commit/9e6baee))
+- Re-baseline agent docs onto canonical blocks ([982e461](https://github.com/NamesMT/aes-gcm/commit/982e461))
+
+### 🏡 Chore
+
+- **devcontainer:** Migrate pnpm store mount to XDG ~/.local/share/pnpm ([040a8bb](https://github.com/NamesMT/aes-gcm/commit/040a8bb))
+- Upgrade TypeScript, Vitest and Vite and load source exports in the playground ([2fc4e8a](https://github.com/NamesMT/aes-gcm/commit/2fc4e8a))
+
+### ✅ Tests
+
+- **release:** Distinguish invalid versions from non-increasing updates ([80cec43](https://github.com/NamesMT/aes-gcm/commit/80cec43))
+
+### ❤️ Contributors
+
+- Trung Dang ([@NamesMT](https://github.com/NamesMT))
+- Codex
+- NamesMT ([@NamesMT](https://github.com/NamesMT))
+
 ## v1.1.1
 
 [compare changes](https://github.com/NamesMT/aes-gcm/compare/v1.1.0...v1.1.1)

@@ -39,7 +39,7 @@ pnpm run dev              # alias of `pnpm run watch`
 - `src/index.ts` — entry; `package.json#source` points here (`exports` / `main` / `types` point at `dist/`).
 - `src/aes-gcm.ts` — implementation (`encrypt`, `decrypt`, `SEPARATOR`), imported as `#src/aes-gcm.js`.
 - `test/index.test.ts` — the only test file; imports through the same `#src/*` alias.
-- `playground/` — private workspace package (Vite + nodemon) consuming this one via `workspace:^`, excluded from the root `tsconfig.json`.
+- `playground/` — private Vite workspace. Run `pnpm --filter playground dev` to inspect the live TypeScript exports without building dist.
 - `.github/workflows/` — `ci.yml` (push/PR: `pnpm lint && pnpm test:types && pnpm test`) and `release.yml` (manual, below).
 
 ## Conventions

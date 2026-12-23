@@ -1,4 +1,4 @@
-import { base64ToUint8Array, stringToUint8Array, toUint8Array, uint8ArrayToBase64 } from 'uint8array-extras'
+import { base64ToUint8Array, stringToUint8Array, uint8ArrayToBase64 } from 'uint8array-extras'
 
 // Local, because consumers may have no @types/node, and version 25 stopped exporting this name.
 type BufferSource = ArrayBufferView | ArrayBuffer
@@ -38,7 +38,7 @@ export async function encrypt(
   ]) // generate key from pw
 
   const ctBuffer = await crypto.subtle.encrypt(alg, key, toBufferSource(content)) // encrypt content using key
-  const ctB64 = uint8ArrayToBase64(toUint8Array(ctBuffer)) // ciphertext as base64 string
+  const ctB64 = uint8ArrayToBase64(new Uint8Array(ctBuffer)) // ciphertext as base64 string
 
   return `${ivB64}${SEPARATOR}${ctB64}`
 }

@@ -1,5 +1,7 @@
-import type { BufferSource } from 'node:stream/web'
 import { base64ToUint8Array, stringToUint8Array, toUint8Array, uint8ArrayToBase64 } from 'uint8array-extras'
+
+// Local, because consumers may have no @types/node, and version 25 stopped exporting this name.
+type BufferSource = ArrayBufferView | ArrayBuffer
 
 function toBufferSource(content: string | BufferSource): BufferSource {
   return typeof content === 'string' // encode content to BufferSource if needed

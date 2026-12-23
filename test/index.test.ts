@@ -32,6 +32,22 @@ describe('basic usages', () => {
     await expect(decrypt(encrypted, 'invalid')).rejects.toThrowError('Decrypt failed')
   })
 
+  it('should encrypt the bytes a buffer held when encrypt() was called', async () => {
+    const pool = Uint8Array.from([0, 1, 2, 3, 4])
+    for (const content of [pool.slice().buffer, pool.slice(), new DataView(pool.slice().buffer, 1, 3)]) {
+      const view = ArrayBuffer.isView(content) ? new Uint8Array(content.buffer, content.byteOffset, content.byteLength) : new Uint8Array(content)
+      const expected = [...view]
+      const encrypting = encrypt(content, password)
+      view.fill(9)
+      expect([...new Uint8Array(await decrypt(await encrypting, password, true))]).toEqual(expected)
+    }
+  })
+
+  it('should reject content that is not a string or buffer', async () => {
+    for (const content of [12345, null, undefined, [1, 2], {}])
+      await expect(encrypt(content as any, password)).rejects.toThrowError(TypeError)
+  })
+
   it('should attach the original error and log nothing when decryption fails', async () => {
     const log = vi.spyOn(console, 'error').mockImplementation(() => {})
     try {

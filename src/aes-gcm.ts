@@ -32,12 +32,11 @@ export const SEPARATOR = '|'
  * (c) enhanced from https://gist.github.com/chrisveness/43bcda93af9f646d083fad678071b90a
  *
  * @param   {string | BufferSource} content - content to be encrypted.
- * @param   {string | BufferSource} password - Password to use to encrypt content.
+ * @param   {string | BufferSource} password - Long random secret. A weak one can be guessed quickly from the result.
  * @returns {string} Encrypted result (iv and ciphertext concatenated).
  *
  * @example
- *   const encrypted = await encrypt('my secret text', 'pw');
- *   encrypt('my secret text', 'pw').then(function(encrypted) { console.log(encrypted); });
+ *   const encrypted = await encrypt('my secret text', secret);
  */
 export async function encrypt(
   content: string | BufferSource,
@@ -69,11 +68,10 @@ export async function encrypt(
  *
  * @param   {string} encryptedInput - encrypted value to be decrypted.
  * @param   {string | BufferSource} password - Password to use to decrypt encryptedInput.
- * @returns {string} Decrypted plaintext.
+ * @returns {string} Decrypted plaintext, without a leading byte order mark.
  *
  * @example
- *   const plaintext = await decrypt(ciphertext, 'pw');
- *   decrypt(ciphertext, 'pw').then(function(plaintext) { console.log(plaintext); });
+ *   const plaintext = await decrypt(ciphertext, secret);
  */
 export async function decrypt(encryptedInput: string, password: string | BufferSource): Promise<string>
 /**
@@ -86,8 +84,7 @@ export async function decrypt(encryptedInput: string, password: string | BufferS
  * @returns {ArrayBuffer} Decrypted encryptedInput as raw ArrayBuffer.
  *
  * @example
- *   const plaintext = await decrypt(ciphertext, 'pw');
- *   decrypt(ciphertext, 'pw').then(function(plaintext) { console.log(plaintext); });
+ *   const buffer = await decrypt(ciphertext, secret, true);
  */
 export async function decrypt(encryptedInput: string, password: string | BufferSource, returnBuffer: true): Promise<ArrayBuffer>
 export async function decrypt(
@@ -121,6 +118,7 @@ export async function decrypt(
     if (returnBuffer)
       return ptBuffer
 
+    // Drops a leading BOM. Keep it so: callers may parse stored values, or use them as keys.
     return new TextDecoder().decode(ptBuffer) // plaintext from ArrayBuffer
   }
   catch (cause) {

@@ -32,10 +32,22 @@ pnpm install @namesmt/aes-gcm
 import { decrypt, encrypt } from '@namesmt/aes-gcm'
 
 const plaintext = 'Hello, world!'
-const password = 'pw'
-const encrypted = await encrypt(plaintext, password)
-const decrypted = await decrypt(encrypted, password)
+const secret = process.env.ENCRYPTION_SECRET! // from: openssl rand -base64 32
+const encrypted = await encrypt(plaintext, secret)
+const decrypted = await decrypt(encrypted, secret)
 ```
+
+**Use a long random secret, not a password a person chose.** The key is a single unsalted SHA-256 of it, so anyone holding an encrypted value can quickly guess a weak one. Keep the secret: values encrypted with it cannot be read with a new one.
+
+<details>
+<summary>Good to know</summary>
+
+- Text comes back without a leading byte order mark (U+FEFF). For the exact text, pass `true` to get the bytes: `new TextDecoder('utf-8', { ignoreBOM: true }).decode(await decrypt(encrypted, secret, true))`.
+- Pass `true` for binary content too; as text, bytes that are not valid UTF-8 are replaced.
+- A wrong secret and altered data both throw `Decrypt failed`, with the original error as `cause`.
+- Content is held in memory as one string, so it suits small values. The limit is around 400 MB on Node.
+
+</details>
 
 ## Releasing
 

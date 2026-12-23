@@ -1,6 +1,41 @@
 # Changelog
 
 
+## v1.1.3
+
+[compare changes](https://github.com/NamesMT/aes-gcm/compare/v1.1.2...v1.1.3)
+
+### 🩹 Fixes
+
+- Keep published types correct without @types/node or with version 25 and later ([9356ed9](https://github.com/NamesMT/aes-gcm/commit/9356ed9))
+- Let encrypt() run in the Vitest jsdom environment ([dc3c08e](https://github.com/NamesMT/aes-gcm/commit/dc3c08e))
+- Stop decrypt() running out of memory on large input ([7f431e9](https://github.com/NamesMT/aes-gcm/commit/7f431e9))
+- Attach the cause of a failed decrypt instead of logging it ([65e4d5a](https://github.com/NamesMT/aes-gcm/commit/65e4d5a))
+- Encrypt the bytes a buffer held when encrypt() was called ([4320f62](https://github.com/NamesMT/aes-gcm/commit/4320f62))
+
+### 💅 Refactors
+
+- Remove a redundant separator check ([f03b186](https://github.com/NamesMT/aes-gcm/commit/f03b186))
+
+### 📖 Documentation
+
+- Ask for a random secret and describe decrypted text ([2b2e665](https://github.com/NamesMT/aes-gcm/commit/2b2e665))
+- Correct the release steps and remove dead pointers ([4ed02d0](https://github.com/NamesMT/aes-gcm/commit/4ed02d0))
+
+### ✅ Tests
+
+- Pin ciphertexts written by published versions ([372d35a](https://github.com/NamesMT/aes-gcm/commit/372d35a))
+
+### 🤖 CI
+
+- Check npm provenance metadata and support guarded publish-only retries ([f3af268](https://github.com/NamesMT/aes-gcm/commit/f3af268))
+- Update Node actions and limit checkout credentials to read-only fetches ([464bdeb](https://github.com/NamesMT/aes-gcm/commit/464bdeb))
+
+### ❤️ Contributors
+
+- NamesMT ([@NamesMT](https://github.com/NamesMT))
+- Trung Dang ([@NamesMT](https://github.com/NamesMT))
+
 ## v1.1.2
 
 [compare changes](https://github.com/NamesMT/aes-gcm/compare/v1.1.1...v1.1.2)

@@ -68,7 +68,7 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^5.4.1",
-    "@namesmt/utils": "^0.5.21",
+    "@namesmt/utils": "^0.5.22",
     "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^4.1.12",
     "changelogen": "0.6.2",
@@ -76,7 +76,7 @@
     "lint-staged": "^15.5.2",
     "semver": "^7.8.6",
     "simple-git-hooks": "^2.14.0",
-    "tsdown": "^0.23.10",
+    "tsdown": "^0.23.11",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^4.1.12"

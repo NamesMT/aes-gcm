@@ -62,7 +62,7 @@ so a `git push` on its own never publishes anything.
 
 1. Go to **Actions → Release → Run workflow** and give it the version to ship, e.g. `1.2.0`.
 2. [`.github/workflows/release.yml`](.github/workflows/release.yml) verifies the version, runs
-   `pnpm run check` and `pnpm run build`, then lets [changelogen](https://github.com/unjs/changelogen)
+   `pnpm run check` and `npm pack`, then lets [changelogen](https://github.com/unjs/changelogen)
    write the changelog, bump `package.json`, commit and tag `v<version>`. It pushes that commit and
    tag, creates the GitHub release, and publishes to npm with a short-lived
    [OIDC](https://docs.npmjs.com/generating-provenance-statements) token and `--provenance`.

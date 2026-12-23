@@ -94,9 +94,6 @@ export async function decrypt(
 ): Promise<string | ArrayBuffer> {
   const pwHash = await crypto.subtle.digest('SHA-256', toBufferSource(password)) // hash the password
 
-  if (!encryptedInput.includes(SEPARATOR)) {
-    throw new Error('Invalid encryptedInput')
-  }
   const inputSplitted = encryptedInput.split(SEPARATOR)
 
   if (inputSplitted.length !== 2) {
@@ -125,4 +122,3 @@ export async function decrypt(
     throw new Error('Decrypt failed', { cause })
   }
 }
-// ###

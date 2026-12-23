@@ -1,0 +1,440 @@
+[
+  {
+    "version": "0.1.1",
+    "name": "ascii",
+    "password": "e2c87c5602d45d336e134098b183613019e51c15a711ea68fe16a18c00c942f1",
+    "ciphertext": "hJhIlyOjKrXN7AX4|jRXxnDNNL0aeJXzFwiblhEQTuor4I205AvBnmPA=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "0.1.1",
+    "name": "empty",
+    "password": "4e9d389f430d2c5fdbfd5126dab901e62f542a131ad12df734a743d9fdf0d133",
+    "ciphertext": "4B33yekGNnYjsj36|O/56QCqMjGEcFCNDSY5UWg==",
+    "text": "",
+    "hex": ""
+  },
+  {
+    "version": "0.1.1",
+    "name": "multi-byte",
+    "password": "f27f90e145e0de92e8cac7e831df059ea3bbf1c4614f156ba7759f11f7226343",
+    "ciphertext": "N+mxbQDOuzi99edz|aGN0/x0C/Hxg2BP9qm9HbwOC8kIKKWin93MD1Ivx2nN4TYCkfCZqz4c9tuz1U9lN8pKg",
+    "text": "Ti\u1ebfng Vi\u1ec7t, \u65e5\u672c\u8a9e, \ud83d\udd10 e\u0301",
+    "hex": "5469e1babf6e67205669e1bb87742c20e697a5e69cace8aa9e2c20f09f94902065cc81"
+  },
+  {
+    "version": "0.1.1",
+    "name": "JSON",
+    "password": "effb5ffb9a6fe2f381e2139cf06554794001ede738ebd8f8c91191386ab712a5",
+    "ciphertext": "Q3DfuKa5hfWxbYVq|KJU4SFBy7hfoMMqaPbatnTbf5yD8fbmSxSrAqeH9oeyq7BvBsA==",
+    "text": "{\"token\":\"a|b\",\"n\":1}",
+    "hex": "7b22746f6b656e223a22617c62222c226e223a317d"
+  },
+  {
+    "version": "0.1.1",
+    "name": "leading BOM",
+    "password": "4de8e8a4376c7a53887dcf4b4130032fbaf390b11689f9876013bbb5084bb634",
+    "ciphertext": "GvrICWP8AbEDHv43|C8QlsgwgsUQw4Thdlf9UESI4eMsePxufzEI=",
+    "text": "{\"a\":1}",
+    "hex": "efbbbf7b2261223a317d"
+  },
+  {
+    "version": "0.1.1",
+    "name": "inner and trailing BOM",
+    "password": "d1e452b694d0306b2b6b399a84ea8eab690fda303324a3e5be45f3390bbf2f15",
+    "ciphertext": "0fACgH6r4rPqONoG|xuCgpB0de62xyHj/R2Lrv3/mZT39meb+",
+    "text": "a\ufeffb\ufeff",
+    "hex": "61efbbbf62efbbbf"
+  },
+  {
+    "version": "0.1.1",
+    "name": "control characters",
+    "password": "5e7c6c1f303f1cd924a9a80d8242db9c089d3472036fa4ceb6c597631b45a8da",
+    "ciphertext": "0JDGwChjekAfOYmM|888myNYLWrOOXjcAjFk3p/R5gXgm",
+    "text": "\u0000 \r\n\t",
+    "hex": "00200d0a09"
+  },
+  {
+    "version": "0.1.1",
+    "name": "lone surrogate",
+    "password": "aabf6710c4ecf5d29a2a46eab269b066ebb2b91ef7990335d5404c028659183d",
+    "ciphertext": "rg4WmwMoSm6Z0mD/|Dzc5d9qqq5cH07QVTCW+MVN6cwpb",
+    "text": "a\ufffdb",
+    "hex": "61efbfbd62"
+  },
+  {
+    "version": "0.1.1",
+    "name": "short password",
+    "password": "pw",
+    "ciphertext": "BSsf93PM6WV8wCIT|zv0ZwHpgQVUqWl7SdiqDfYHnYYJy8Jb9ssMY5nU=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "0.1.1",
+    "name": "empty password",
+    "password": "",
+    "ciphertext": "5E0fnMGbiRIZdIQN|C8VS8OspVyRiFSnZ4NWq7hcP3f9LtBWDM9iizKg=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "0.1.1",
+    "name": "composed password",
+    "password": "\u00e9",
+    "ciphertext": "rKm64cbUabxZ8s/j|t1IE8PUhMiktMZEQk+DNXb5LTW6ncPcCdpkgw+8=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "0.1.1",
+    "name": "decomposed password",
+    "password": "e\u0301",
+    "ciphertext": "w5AUkrCujUkdiV0n|AdcYVg3qYPwvWS5skZuyj/2TfY0puEtqbSJfomo=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.0.0",
+    "name": "ascii",
+    "password": "e2c87c5602d45d336e134098b183613019e51c15a711ea68fe16a18c00c942f1",
+    "ciphertext": "dP8RljpUuSlxVpTP|rq8wl6Idze0+Hl0E9ou8YX2fvipEvHg601kjQcY=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.0.0",
+    "name": "empty",
+    "password": "4e9d389f430d2c5fdbfd5126dab901e62f542a131ad12df734a743d9fdf0d133",
+    "ciphertext": "qtPIRaF8Xreu5xiZ|AM9HJxH55M9GjaH93M0zKA==",
+    "text": "",
+    "hex": ""
+  },
+  {
+    "version": "1.0.0",
+    "name": "multi-byte",
+    "password": "f27f90e145e0de92e8cac7e831df059ea3bbf1c4614f156ba7759f11f7226343",
+    "ciphertext": "PWNL3u1Zl4mU119u|R85RShM7uTGgy0TgB6H/+7Va1uJBVGKy1Q1XsLvq3u16glnOAgOG/H85OPXV4K/OCU5s",
+    "text": "Ti\u1ebfng Vi\u1ec7t, \u65e5\u672c\u8a9e, \ud83d\udd10 e\u0301",
+    "hex": "5469e1babf6e67205669e1bb87742c20e697a5e69cace8aa9e2c20f09f94902065cc81"
+  },
+  {
+    "version": "1.0.0",
+    "name": "JSON",
+    "password": "effb5ffb9a6fe2f381e2139cf06554794001ede738ebd8f8c91191386ab712a5",
+    "ciphertext": "6oeqxCp4S8LwRgac|MjMu2SeDLI6S4Th+X5Om6M4B+cixTKe3hDZ46CoscYEv18+Qvg==",
+    "text": "{\"token\":\"a|b\",\"n\":1}",
+    "hex": "7b22746f6b656e223a22617c62222c226e223a317d"
+  },
+  {
+    "version": "1.0.0",
+    "name": "leading BOM",
+    "password": "4de8e8a4376c7a53887dcf4b4130032fbaf390b11689f9876013bbb5084bb634",
+    "ciphertext": "QgxAI7B4FJa42LA9|pz5mRrN8vFIkRsNbOBIbKcdKfndS6ELK0Qc=",
+    "text": "{\"a\":1}",
+    "hex": "efbbbf7b2261223a317d"
+  },
+  {
+    "version": "1.0.0",
+    "name": "inner and trailing BOM",
+    "password": "d1e452b694d0306b2b6b399a84ea8eab690fda303324a3e5be45f3390bbf2f15",
+    "ciphertext": "7rki6/Wxwz3jJVf/|uwojpGezsZ4IjEl+XxdbEnYfzexamnBr",
+    "text": "a\ufeffb\ufeff",
+    "hex": "61efbbbf62efbbbf"
+  },
+  {
+    "version": "1.0.0",
+    "name": "control characters",
+    "password": "5e7c6c1f303f1cd924a9a80d8242db9c089d3472036fa4ceb6c597631b45a8da",
+    "ciphertext": "CPjIxiEAEXTevuBK|VRkhTFaH0VcWucg6VaXag9aGrrGI",
+    "text": "\u0000 \r\n\t",
+    "hex": "00200d0a09"
+  },
+  {
+    "version": "1.0.0",
+    "name": "lone surrogate",
+    "password": "aabf6710c4ecf5d29a2a46eab269b066ebb2b91ef7990335d5404c028659183d",
+    "ciphertext": "GtogokbZkMHPmi/L|08UjLdoqCKkEcU9oIR7zND6ZOGrI",
+    "text": "a\ufffdb",
+    "hex": "61efbfbd62"
+  },
+  {
+    "version": "1.0.0",
+    "name": "short password",
+    "password": "pw",
+    "ciphertext": "Uy7m+/5LbwZ0IOyo|oN9KNBJgpR+j98+U+F/mXLn1en3DGck9gtwTKz4=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.0.0",
+    "name": "empty password",
+    "password": "",
+    "ciphertext": "dW88zgriG8oFFAkP|1TwGhlqnPdxpYLZy3++7Cg7xbknZRSKiiwMghcA=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.0.0",
+    "name": "composed password",
+    "password": "\u00e9",
+    "ciphertext": "v407QXsJ3oKz9L4m|F33dabbY1fP6ID7QeZfNaWv2AB3NSLT5rVmCzb8=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.0.0",
+    "name": "decomposed password",
+    "password": "e\u0301",
+    "ciphertext": "I8XV6z/v1Qez7qtJ|KvNWZ/fJhlpQRW0tnB07iRK5ZZJZ/84xpeTAGT4=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.0.0",
+    "name": "binary content",
+    "password": "pw",
+    "ciphertext": "1ahz/ivYK7IcOxVS|vfmKi+DrjWaYkkmv1PqWQLBYhMoHgdxNkWYdlXX8HPpzwHUIM3ckdIEPg/983D3XT47Lo+ijCEIMYeGpslqpZNqCLjpSKI6hvO5khNuLjaHUdRmqqUD/oCeUAdOAKO5UewDXSp40Mz6mLv59lCwy76uEppZzXcqKzKTYNgqfpvoYhrJ/YfNcEVQbj2YFeBNyiD+mX4C42isRcSq7IKuidYFlXhI8H/wo1h/zrcaStdHJILOE7F9g0SKtNCvkFFv4XPRruw0R8UKyhs1yOz+Wwr2VCFflUTOH78lKw1MAVFVn7h7TYscFwmFwez1uiea7Drb8Gq67AzT5j83FG2Siquu07R5yJGaUEjIF++WbovA=",
+    "text": "\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+    "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+  },
+  {
+    "version": "1.0.0",
+    "name": "binary password",
+    "password": {
+      "hex": "00ff800a"
+    },
+    "ciphertext": "97cRc+QEZSRd5luD|4dTBKdt9LBbm/Eo7R9KQ9SGoQtG5469Oh9bEVxk=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.0",
+    "name": "ascii",
+    "password": "e2c87c5602d45d336e134098b183613019e51c15a711ea68fe16a18c00c942f1",
+    "ciphertext": "tdKcAAwLyyPKi4Hf|fgSPmbhvAJz8k0HJWk6zTcejhMHwiQlv0GRgE9E=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.0",
+    "name": "empty",
+    "password": "4e9d389f430d2c5fdbfd5126dab901e62f542a131ad12df734a743d9fdf0d133",
+    "ciphertext": "haArt8HRprfFjeMe|P8iQtTlh1sK1YzRR9/D20w==",
+    "text": "",
+    "hex": ""
+  },
+  {
+    "version": "1.1.0",
+    "name": "multi-byte",
+    "password": "f27f90e145e0de92e8cac7e831df059ea3bbf1c4614f156ba7759f11f7226343",
+    "ciphertext": "+Wv3qtDdVNNlsyqe|YQlcAD4ZesWQnjztfHDYzf142uEzxz41qNChphQrGQaShH2An0kRCwXjIqgy+RiZcg8N",
+    "text": "Ti\u1ebfng Vi\u1ec7t, \u65e5\u672c\u8a9e, \ud83d\udd10 e\u0301",
+    "hex": "5469e1babf6e67205669e1bb87742c20e697a5e69cace8aa9e2c20f09f94902065cc81"
+  },
+  {
+    "version": "1.1.0",
+    "name": "JSON",
+    "password": "effb5ffb9a6fe2f381e2139cf06554794001ede738ebd8f8c91191386ab712a5",
+    "ciphertext": "Pk32V1hfnVrGLaAg|5mzTQTmufFCzFdBgyGgU7uXAZnmqD/UC3CZn8gLUQI1no+CKlA==",
+    "text": "{\"token\":\"a|b\",\"n\":1}",
+    "hex": "7b22746f6b656e223a22617c62222c226e223a317d"
+  },
+  {
+    "version": "1.1.0",
+    "name": "leading BOM",
+    "password": "4de8e8a4376c7a53887dcf4b4130032fbaf390b11689f9876013bbb5084bb634",
+    "ciphertext": "0oT9FuLm2vEr/sr0|MTq27vNuwdYYpUmxTedAyJZ9lGudl4laHdI=",
+    "text": "{\"a\":1}",
+    "hex": "efbbbf7b2261223a317d"
+  },
+  {
+    "version": "1.1.0",
+    "name": "inner and trailing BOM",
+    "password": "d1e452b694d0306b2b6b399a84ea8eab690fda303324a3e5be45f3390bbf2f15",
+    "ciphertext": "hOuBoC6aXQtsqm+e|yCiLQPvtmj+oAEowApneW0zFvhligKyU",
+    "text": "a\ufeffb\ufeff",
+    "hex": "61efbbbf62efbbbf"
+  },
+  {
+    "version": "1.1.0",
+    "name": "control characters",
+    "password": "5e7c6c1f303f1cd924a9a80d8242db9c089d3472036fa4ceb6c597631b45a8da",
+    "ciphertext": "QsH5rwarnc1gshv+|9++u1twqfL2S2tcE9kQMu+RRbqg/",
+    "text": "\u0000 \r\n\t",
+    "hex": "00200d0a09"
+  },
+  {
+    "version": "1.1.0",
+    "name": "lone surrogate",
+    "password": "aabf6710c4ecf5d29a2a46eab269b066ebb2b91ef7990335d5404c028659183d",
+    "ciphertext": "BNvCN1zh40SNHiFa|ywES+KMrF1dt48KHOJ9hYFmsKRRG",
+    "text": "a\ufffdb",
+    "hex": "61efbfbd62"
+  },
+  {
+    "version": "1.1.0",
+    "name": "short password",
+    "password": "pw",
+    "ciphertext": "bc+7IuWTJLak/mvd|/EJz977LkKdmAN4g7VJ6cctZDIPpKmpjUkGPvLo=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.0",
+    "name": "empty password",
+    "password": "",
+    "ciphertext": "EZnAFV578Ig4HfAT|eGKx8RpMggJTVNjJ4HjWNxOonoB3xlS70iTRoVw=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.0",
+    "name": "composed password",
+    "password": "\u00e9",
+    "ciphertext": "WYN3j0xkoZakBd0b|Abyn+Y3d85ZuVIMBjDZ4ErKIFsiNIzm3kcyfIKc=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.0",
+    "name": "decomposed password",
+    "password": "e\u0301",
+    "ciphertext": "ieWfkpVbgCzTNR18|prCkkA94DuBEX0+ftfN3qYW2c/KSFdAurZm67bs=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.0",
+    "name": "binary content",
+    "password": "pw",
+    "ciphertext": "YNJAvItfL4vtsV1h|E/5c0ZTOQ1/+vCYVmGPOzct1y58lAKmRnguGVceRE2Xns4trlT/FW2fuYT+l5E/aOdmcQu2I4SScR8hgPd0DpLFbpHE9uU8TF/K5qNyf0Mkx35YcDZJnhZ6cwCCwHksko11t2YtwLmX/GCB44nO51/vwLOABsTdkZhE3E5eGY/fxa8u9OoDld3g9NE/WoRUg57aiaWOQsvIrKU3m/1MSu3uIfom6YdCih3Dz5wACXEgAQ3jHvW8sGCgJUdJjand/SRa5MDzbKnlsHKTrE+sNvGeU3MaECXzFga4TX70m7Y3oYdTuw9RhocQGGkEzmUc/7vRnTLDekv2MO2sCyFSQhzuxOsowZPJo/yOuVafF4GE=",
+    "text": "\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+    "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+  },
+  {
+    "version": "1.1.0",
+    "name": "binary password",
+    "password": {
+      "hex": "00ff800a"
+    },
+    "ciphertext": "bfDLG9sCt84YIxkd|UpT5Cv03MTHRRVqViUribviYCQhibV8dFBZMbt4=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.2",
+    "name": "ascii",
+    "password": "e2c87c5602d45d336e134098b183613019e51c15a711ea68fe16a18c00c942f1",
+    "ciphertext": "rxKsTPTYivMJHabf|j31e6ZEvPaAF13aQbj7YBA6KcVfsqJcnvW9vtY0=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.2",
+    "name": "empty",
+    "password": "4e9d389f430d2c5fdbfd5126dab901e62f542a131ad12df734a743d9fdf0d133",
+    "ciphertext": "1WMuAwYrS9iWA2lX|lZed/GPVTYUYa3+deIDuKQ==",
+    "text": "",
+    "hex": ""
+  },
+  {
+    "version": "1.1.2",
+    "name": "multi-byte",
+    "password": "f27f90e145e0de92e8cac7e831df059ea3bbf1c4614f156ba7759f11f7226343",
+    "ciphertext": "AOvtMQqJ+66RTGIx|Ydm9hAHUXx4egfpBnh7M1yfEJhskURH6mMhPeoak7f7uiGVR3rTRAIeiaJXsD8bvwZe5",
+    "text": "Ti\u1ebfng Vi\u1ec7t, \u65e5\u672c\u8a9e, \ud83d\udd10 e\u0301",
+    "hex": "5469e1babf6e67205669e1bb87742c20e697a5e69cace8aa9e2c20f09f94902065cc81"
+  },
+  {
+    "version": "1.1.2",
+    "name": "JSON",
+    "password": "effb5ffb9a6fe2f381e2139cf06554794001ede738ebd8f8c91191386ab712a5",
+    "ciphertext": "R4yRmPzkfgZFL58d|43YQDi/qbP6JnRdDovZ3KWERLi44oSu9ECkRyZavTU7lWeRy6w==",
+    "text": "{\"token\":\"a|b\",\"n\":1}",
+    "hex": "7b22746f6b656e223a22617c62222c226e223a317d"
+  },
+  {
+    "version": "1.1.2",
+    "name": "leading BOM",
+    "password": "4de8e8a4376c7a53887dcf4b4130032fbaf390b11689f9876013bbb5084bb634",
+    "ciphertext": "FHC2hRn2agaZ3KzL|pB7W+mMTMb4IxE/8c1bQq2JrOz1rkn2Bo4A=",
+    "text": "{\"a\":1}",
+    "hex": "efbbbf7b2261223a317d"
+  },
+  {
+    "version": "1.1.2",
+    "name": "inner and trailing BOM",
+    "password": "d1e452b694d0306b2b6b399a84ea8eab690fda303324a3e5be45f3390bbf2f15",
+    "ciphertext": "J+tJuHkYgzaDKcb5|wcwbXFZ5k5kUb8pXy/+lLVgVlfmeBAgQ",
+    "text": "a\ufeffb\ufeff",
+    "hex": "61efbbbf62efbbbf"
+  },
+  {
+    "version": "1.1.2",
+    "name": "control characters",
+    "password": "5e7c6c1f303f1cd924a9a80d8242db9c089d3472036fa4ceb6c597631b45a8da",
+    "ciphertext": "Pbn33uBMbmMThDcl|5RqfZn+/m28h5YcA5plV8ccum88H",
+    "text": "\u0000 \r\n\t",
+    "hex": "00200d0a09"
+  },
+  {
+    "version": "1.1.2",
+    "name": "lone surrogate",
+    "password": "aabf6710c4ecf5d29a2a46eab269b066ebb2b91ef7990335d5404c028659183d",
+    "ciphertext": "+i01p0/pIQC84/ct|X+p8MsPNk80e503cHSE+jOVXMPK8",
+    "text": "a\ufffdb",
+    "hex": "61efbfbd62"
+  },
+  {
+    "version": "1.1.2",
+    "name": "short password",
+    "password": "pw",
+    "ciphertext": "ZB8lnX9O9Dw/Aq7i|rptwqh8jS81YwuWxVYcE48TB6vOKzYt3VH79pMA=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.2",
+    "name": "empty password",
+    "password": "",
+    "ciphertext": "C84JMxGm6IvoGUyr|u+L7TIB9lJ2ALqYCLpgRVlRuGs/xBx+NpCuk3nE=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.2",
+    "name": "composed password",
+    "password": "\u00e9",
+    "ciphertext": "0a/4z5rSHUUJ73oK|zahRcHvHY1TwnQHJvW4fnS1Le1O4pS4lMFH8sn0=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.2",
+    "name": "decomposed password",
+    "password": "e\u0301",
+    "ciphertext": "vIAOkdeuHHz9P3NY|F0aYrVqplzuVZmYEx9o0hsivdVVAVqPWv9nAH0s=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  },
+  {
+    "version": "1.1.2",
+    "name": "binary content",
+    "password": "pw",
+    "ciphertext": "97OCTEG3edXw5xFr|iOQ2T+w163NJF+KMS24rOilmi/SzTd3LXUSGFYuSVkU6gLByJJT8tPaDrGqZqcazBKm6XgBog6S7ebBSyc21eJWVJprcvmAJuJVBMqUuXw8O/cIMp1KCDuX9SyiIfskrrGhLBSd7xCN8esKVOqHmyYneEzZfpLrJpzOTavKsOzqERkWfKhnzDWp+jQV93/K+bweFKHc7PhRuG2Qd7lw4ZjI9VMr8HWvYL6dwkxwnpslSxJpKGYIjLthKHDsjHw0rtp6TN78ERCLrpoWFvi1z+yAoPt86/AbW4o/VuT0TrbWOYbqsZbnCKVr5ld5pBjHkS2pwlM05APFBUediMXJiFMWxNUMLkk/6bwbnV9ZW29Y=",
+    "text": "\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+    "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+  },
+  {
+    "version": "1.1.2",
+    "name": "binary password",
+    "password": {
+      "hex": "00ff800a"
+    },
+    "ciphertext": "7IpovaoO/TqS8osC|InyyMuYHgeJRuQ+pJ4ZwhNqRwoZH2IGemqF9ABQ=",
+    "text": "Hello, world!",
+    "hex": "48656c6c6f2c20776f726c6421"
+  }
+]

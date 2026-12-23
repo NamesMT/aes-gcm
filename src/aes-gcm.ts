@@ -1,4 +1,4 @@
-import { base64ToUint8Array, stringToUint8Array, uint8ArrayToBase64 } from 'uint8array-extras'
+import { stringToUint8Array, uint8ArrayToBase64 } from 'uint8array-extras'
 
 // Local, because consumers may have no @types/node, and version 25 stopped exporting this name.
 type BufferSource = ArrayBufferView | ArrayBuffer
@@ -7,6 +7,17 @@ function toBufferSource(content: string | BufferSource): BufferSource {
   return typeof content === 'string' // encode content to BufferSource if needed
     ? stringToUint8Array(content)
     : content
+}
+
+// Accepts url-safe and unpadded base64, as stored ciphertexts may be either.
+// A loop, because Uint8Array.from(string) runs out of heap on large input.
+function base64ToUint8Array(base64: string): Uint8Array<ArrayBuffer> {
+  const standard = base64.replaceAll('-', '+').replaceAll('_', '/')
+  const binary = atob(standard + '='.repeat((4 - (standard.length % 4)) % 4))
+  const bytes = new Uint8Array(binary.length)
+  for (let i = 0; i < binary.length; i++)
+    bytes[i] = binary.charCodeAt(i)
+  return bytes
 }
 
 export const SEPARATOR = '|'

@@ -31,4 +31,13 @@ describe('basic usages', () => {
     const encrypted = await encrypt(plaintext, password)
     await expect(decrypt(encrypted, 'invalid')).rejects.toThrowError('Decrypt failed')
   })
+
+  it('should decrypt large content without running out of memory', { timeout: 60_000 }, async () => {
+    const content = new Uint8Array(100 * 1024 * 1024).fill(97)
+    content[content.length - 1] = 255
+    const decrypted = new Uint8Array(await decrypt(await encrypt(content, password), password, true))
+    expect(decrypted.length).toBe(content.length)
+    expect(decrypted.at(0)).toBe(97)
+    expect(decrypted.at(-1)).toBe(255)
+  })
 })

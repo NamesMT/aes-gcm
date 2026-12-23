@@ -114,9 +114,8 @@ export async function decrypt(
 
     return new TextDecoder().decode(ptBuffer) // plaintext from ArrayBuffer
   }
-  catch (e) {
-    console.error(e)
-    throw new Error('Decrypt failed')
+  catch (cause) {
+    throw new Error('Decrypt failed', { cause })
   }
 }
 // ###

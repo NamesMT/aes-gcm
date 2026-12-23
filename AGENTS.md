@@ -38,7 +38,7 @@ pnpm run dev              # alias of `pnpm run watch`
 
 - `src/index.ts` — entry; `package.json#source` points here (`exports` / `main` / `types` point at `dist/`).
 - `src/aes-gcm.ts` — implementation (`encrypt`, `decrypt`, `SEPARATOR`), imported as `#src/aes-gcm.js`.
-- `test/index.test.ts` — the only test file; imports through the same `#src/*` alias.
+- `test/` — `index` (behaviour), `compat` (published ciphertexts), `realm` (jsdom-like globals), `types` (declarations without `@types/node`); imports through the same `#src/*` alias.
 - `playground/` — private Vite workspace. Run `pnpm --filter playground dev` to inspect the live TypeScript exports without building dist.
 - `.github/workflows/` — `ci.yml` (push/PR: `pnpm lint && pnpm test:types && pnpm test`) and `release.yml` (manual, below).
 
@@ -102,4 +102,5 @@ pnpm run dev              # alias of `pnpm run watch`
 - `package.json` declares Node >= 22 and CI tests on 22.x, but `release.yml` uses Node 24 because npm trusted publishing needs npm >= 11.5.1.
 - `decrypt()` throws `Invalid encryptedInput` unless the input splits into exactly two parts on `SEPARATOR` (`|`), and rethrows any Web Crypto failure as `Decrypt failed` with the original error as `cause`.
 - `decrypt()` takes a third `returnBuffer` argument: pass `true` to get the raw `ArrayBuffer` (no `TextDecoder` step) instead of a string.
+- Stored ciphertexts must stay readable, with the same returned text. `test/fixtures/published-ciphertexts.json` holds values from published versions: add rows, never regenerate it.
 - `repository.url` must keep the canonical `NamesMT` casing — with `--provenance`, npm fails the publish when the URL owner does not match the GitHub owner.

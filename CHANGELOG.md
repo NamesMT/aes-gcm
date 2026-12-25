@@ -1,6 +1,28 @@
 # Changelog
 
 
+## v1.1.4
+
+[compare changes](https://github.com/NamesMT/aes-gcm/compare/v1.1.3...v1.1.4)
+
+### 🔥 Performance
+
+- Speed up base64 of large values ([9dfed62](https://github.com/NamesMT/aes-gcm/commit/9dfed62))
+
+### 🩹 Fixes
+
+- **deps:** Update pnpm to 12.30.1 ([f64a1f2](https://github.com/NamesMT/aes-gcm/commit/f64a1f2))
+- Wait a day before installing new dependency versions ([ecb281f](https://github.com/NamesMT/aes-gcm/commit/ecb281f))
+
+### 🤖 CI
+
+- Run release tools from the lockfile and pin actions ([ed5dbab](https://github.com/NamesMT/aes-gcm/commit/ed5dbab))
+- Pin the actions of the other workflows ([379dbb3](https://github.com/NamesMT/aes-gcm/commit/379dbb3))
+
+### ❤️ Contributors
+
+- NamesMT ([@NamesMT](https://github.com/NamesMT))
+
 ## v1.1.3
 
 [compare changes](https://github.com/NamesMT/aes-gcm/compare/v1.1.2...v1.1.3)

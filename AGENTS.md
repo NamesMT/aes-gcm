@@ -36,7 +36,8 @@ pnpm run dev              # alias of `pnpm run watch`
 
 - `src/index.ts` — entry; `package.json#source` points here (`exports` / `main` / `types` point at `dist/`).
 - `src/aes-gcm.ts` — implementation (`encrypt`, `decrypt`, `SEPARATOR`), imported as `#src/aes-gcm.js`.
-- `test/` — `index` (behaviour), `compat` (published ciphertexts), `realm` (jsdom-like globals), `types` (declarations without `@types/node`); imports through the same `#src/*` alias.
+- `src/base64.ts` — native base64 where the runtime has it, else a fallback. `atob` decides what is accepted, as in published versions.
+- `test/` — `index` (behaviour), `compat` (published ciphertexts), `base64` (each fallback against what published versions accept), `realm` (jsdom-like globals), `types` (declarations without `@types/node`); imports through the same `#src/*` alias.
 - `playground/` — private Vite workspace. Run `pnpm --filter playground dev` to inspect the live TypeScript exports without building dist.
 - `.github/workflows/` — `ci.yml` (push/PR: `pnpm lint && pnpm test:types && pnpm test`) and `release.yml` (manual, below).
 
